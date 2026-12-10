@@ -33,9 +33,6 @@ export function Objectives() {
     >
       <div className="max-w-6xl mx-auto">
         <FadeIn>
-          <p className="text-xs font-bold uppercase tracking-[0.22em] text-brand-gold mb-3">
-            {goals2027Data.eyebrow}
-          </p>
           <h2 className="text-3xl sm:text-4xl md:text-5xl font-heading font-bold text-brand-ivory mb-12 text-balance">
             {goals2027Data.title}
           </h2>
@@ -51,15 +48,22 @@ export function Objectives() {
 
             <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
               <div className="lg:col-span-6">
-                <div className="flex flex-wrap items-baseline gap-x-4 gap-y-2 mb-4">
+                <div className="flex flex-wrap items-baseline gap-x-4 gap-y-2 mb-1">
                   <span className="text-4xl sm:text-6xl font-heading font-bold text-brand-gold-light tracking-tight tabular-nums">
                     <AnimatedCounter value={expansion.digitalTargetNumeric} prefix="R$ " suffix=" mil/mês" />
                   </span>
                 </div>
+                <p className="text-sm font-semibold text-brand-ivory/90 mb-2">
+                  {expansion.digitalTargetCaption}
+                </p>
+                <p className="text-xs text-brand-ivory/65 mb-5 leading-relaxed tabular-nums">
+                  {expansion.currentBenchmarkNote}
+                </p>
 
                 <ul className="space-y-2 text-sm text-brand-ivory/85 tabular-nums">
-                  <li>{expansion.conversionLabel}</li>
-                  <li>{expansion.costPerSaleLabel}</li>
+                  {expansion.bullets.map((bullet) => (
+                    <li key={bullet}>{bullet}</li>
+                  ))}
                   <li className="text-brand-gold-light font-medium">{expansion.shortcutLabel}</li>
                 </ul>
               </div>

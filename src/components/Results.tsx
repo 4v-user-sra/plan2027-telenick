@@ -14,9 +14,6 @@ export function Results() {
     >
       <div className="max-w-6xl mx-auto">
         <FadeIn>
-          <p className="text-xs font-bold uppercase tracking-[0.22em] text-brand-gold mb-3">
-            {performance2026Data.eyebrow}
-          </p>
           <h2 className="text-3xl sm:text-4xl md:text-5xl font-heading font-bold text-brand-ivory mb-4 text-balance">
             {performance2026Data.title}
           </h2>
@@ -48,6 +45,9 @@ export function Results() {
 
               <p className="text-sm text-brand-ivory/80 font-medium leading-relaxed">
                 {featuredRevenue.unitNote}
+              </p>
+              <p className="mt-3 text-xs text-brand-ivory/65 leading-relaxed">
+                {featuredRevenue.extraNote}
               </p>
             </div>
           </FadeIn>
@@ -104,6 +104,10 @@ export function Results() {
                   </div>
                 ))}
               </div>
+            </div>
+
+            <div className="mt-5 pt-3.5 border-t border-brand-gold/15 text-[11px] text-brand-ivory/65 leading-relaxed">
+              {channelComparison.footnote}
             </div>
           </FadeIn>
         </div>

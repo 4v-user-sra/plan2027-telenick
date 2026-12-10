@@ -2,7 +2,7 @@ import { projectTimeline2026Data } from '../data';
 import { FadeIn } from './FadeIn';
 
 export function VolumeSection() {
-  const { phases, techDeliveries } = projectTimeline2026Data;
+  const { phases } = projectTimeline2026Data;
 
   return (
     <section
@@ -11,9 +11,6 @@ export function VolumeSection() {
     >
       <div className="max-w-6xl mx-auto">
         <FadeIn>
-          <p className="text-xs font-bold uppercase tracking-[0.22em] text-brand-gold mb-3">
-            {projectTimeline2026Data.eyebrow}
-          </p>
           <h2 className="text-3xl sm:text-4xl md:text-5xl font-heading font-bold text-brand-ivory mb-4 text-balance">
             {projectTimeline2026Data.title}
           </h2>
@@ -22,7 +19,7 @@ export function VolumeSection() {
           </p>
         </FadeIn>
 
-        <div className="grid grid-cols-1 sm:grid-cols-3 gap-5 mb-8">
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5">
           {phases.map((item, idx) => (
             <FadeIn
               key={item.label}
@@ -44,30 +41,6 @@ export function VolumeSection() {
           ))}
         </div>
 
-        {/* Detailed Tech Deliveries */}
-        <div className="grid grid-cols-1 gap-6 items-stretch">
-          <FadeIn
-            delay={0.12}
-            className="bg-brand-surface/92 border border-brand-gold/25 rounded-[14px] p-6"
-          >
-            <h3 className="text-lg font-heading font-bold text-brand-ivory mb-4">
-              Estrutura, LPs & Automações (Out–Dez/2026)
-            </h3>
-            <div className="grid grid-cols-1 sm:grid-cols-2 gap-x-6 gap-y-3 text-xs tabular-nums">
-              {techDeliveries.map((entry) => (
-                <div
-                  key={`${entry.date}-${entry.item}`}
-                  className="border-b border-brand-gold/10 pb-2.5"
-                >
-                  <span className="font-mono font-bold text-brand-gold block mb-0.5">
-                    {entry.date}
-                  </span>
-                  <span className="text-brand-ivory/85 leading-relaxed">{entry.item}</span>
-                </div>
-              ))}
-            </div>
-          </FadeIn>
-        </div>
       </div>
     </section>
   );

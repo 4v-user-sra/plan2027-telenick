@@ -1,6 +1,3 @@
-import provaSocialImg from './assets/images/telenick_prova_social_radio_1796912984405.jpg';
-import nk6000Img from './assets/images/telenick_nk6000_processor_1796912984736.jpg';
-import str100wImg from './assets/images/telenick_str100w_bancada_1796912984905.jpg';
 import { calculateChannelShare } from './utils/metrics';
 
 export const openingData = {
@@ -57,45 +54,48 @@ export const performance2026Data = {
   eyebrow: "02 · Resultados de Mídia & Faturamento Consolidado",
   title: "Faturamento & Mídia 2026",
   subtitle:
-    "Consolidado de 01/01 a 04/12/2026 · Meta Ads, Google Ads e atribuição de vendas informadas pelo cliente.",
+    "Consolidado de 01/01 a 09/12/2026 · Meta Ads, Google Ads e vendas registradas no Kommo.",
   featuredRevenue: {
-    eyebrow: "Pipeline Aberto no Kommo · ROAS ~9,6x (Set–Nov)",
-    numericValue: 500,
+    eyebrow: "Faturamento no CRM · 2026 (01/01–09/12)",
+    numericValue: 357164,
     decimals: 0,
     prefix: "R$ ",
-    suffix: " mil",
+    suffix: "",
     unitNote:
-      "~R$ 500 mil em propostas abertas no Kommo · ~R$ 53 mil em vendas estimadas set–nov (mídia ~R$ 5,5–6 mil) · Conversão lead → venda ~2%."
+      "50 vendas ganhas no Kommo (Closed - Won) · ticket médio R$ 7.143 · mídia no período R$ 34,2 mil (ROAS 10,5x sobre todas as vendas). No Q4 (01/10–09/12): 19 vendas (R$ 130 mil · ROAS 19,3x), sendo R$ 30,4 mil com origem confirmada (ROAS 4,5x) e R$ 41,9 mil sem origem.",
+    extraNote:
+      "Pipeline em negociação: R$ 2,79 mi em 535 oportunidades (Proposta → Quente · ticket mediano R$ 4.990)"
   },
   channelComparison: {
-    title: "Meta Ads × Google Ads (01/01–04/12/2026)",
-    subtitle: "Total investido: ~R$ 33,9 mil · ~5.100 contatos gerados (~R$ 6,60/contato)",
+    title: "Meta Ads × Google Ads (01/01–09/12/2026)",
+    subtitle: "Total investido: R$ 34,2 mil · 5.139 contatos gerados (~R$ 6,65/contato)",
+    footnote: "No Google, as conversões incluem cliques no WhatsApp e cliques de saída.",
     insight:
       "O Meta traz volume barato (remarketing e prova social); o Google traz intenção de compra (quem busca transmissor para trocar equipamento queimado). Os dois juntos sustentam o funil.",
     rows: [
       {
         label: "Investimento",
-        metaValue: "~R$ 13.353 (39%)",
-        googleValue: "R$ 20.500,92 (61%)",
-        metaShare: calculateChannelShare(13353, 20500.92)
+        metaValue: "R$ 13.407,62 (39%)",
+        googleValue: "R$ 20.766,95 (61%)",
+        metaShare: calculateChannelShare(13407.62, 20766.95)
       },
       {
         label: "Impressões",
-        metaValue: "~1.395.600",
-        googleValue: "96.053",
-        metaShare: calculateChannelShare(1395600, 96053)
+        metaValue: "1.401.313",
+        googleValue: "97.027",
+        metaShare: calculateChannelShare(1401313, 97027)
       },
       {
         label: "Cliques / CTR",
-        metaValue: "11.754 (0,84%)",
-        googleValue: "7.461 (7,77%)",
-        metaShare: calculateChannelShare(11754, 7461)
+        metaValue: "11.832 (0,84%)",
+        googleValue: "7.522 (7,75%)",
+        metaShare: calculateChannelShare(11832, 7522)
       },
       {
         label: "Conversões",
-        metaValue: "4.231 (R$ 3,16)",
-        googleValue: "882 (R$ 23,23)",
-        metaShare: calculateChannelShare(4231, 882)
+        metaValue: "4.253 (R$ 3,15)",
+        googleValue: "886 (R$ 23,45)",
+        metaShare: calculateChannelShare(4253, 886)
       }
     ] as PerformanceBarMetric[]
   },
@@ -131,42 +131,41 @@ export const performance2026Data = {
   cards: [
     {
       label: "Investimento 2026",
-      value: "R$ 33,9 mil",
+      value: "R$ 34,2 mil",
       detail: "Meta 39% · Google 61%",
       fillPercent: 61,
-      subLabel: "~R$ 13,4 mil vs R$ 20,5 mil"
+      subLabel: "Q4: R$ 6,7 mil"
     },
     {
       label: "Impressões",
-      value: "1,49 milhão",
-      detail: "Meta ~1,40 mi · Google 96 mil",
+      value: "1,50 milhão",
+      detail: "Meta 1,40 mi · Google 97 mil",
       fillPercent: 94
     },
     {
-      label: "Alcance Meta",
-      value: "~648 mil",
-      detail: "Pessoas alcançadas no Meta",
+      label: "Vendas no CRM 2026",
+      value: "50 vendas",
+      detail: "R$ 357 mil · ticket médio R$ 7.143 · ROAS ano 10,5x",
       fillPercent: 78
     },
     {
       label: "Cliques / CTR",
-      value: "19,2 mil",
-      detail: "CTR 7,77% Google · 0,84% Meta",
+      value: "19,4 mil",
+      detail: "CTR 7,75% Google · 0,84% Meta",
       fillPercent: 77
     },
     {
       label: "Contatos Gerados",
-      value: "~5.100",
-      detail: "4.231 Meta + 882 Google",
+      value: "~5.140",
+      detail: "4.253 Meta + 886 Google",
       fillPercent: 83,
-      subLabel: "Custo médio ~R$ 6,60"
+      subLabel: "Custo médio ~R$ 6,65"
     },
     {
       label: "Pipeline Kommo",
-      value: "~R$ 500 mil",
-      detail: "Em propostas abertas no CRM",
-      fillPercent: 90,
-      subLabel: "ROAS set–nov ≈ 9,6x"
+      value: "R$ 2,79 mi",
+      detail: "535 oportunidades abertas",
+      fillPercent: 92
     }
   ] as PerformanceCardMetric[],
   pendingVerification:
@@ -180,8 +179,8 @@ export interface CreativeWin {
   offerTested: string;
   visualStat: string;
   visualPercent: number;
-  imageSrc?: string;
-  imageAlt?: string;
+  imageSrc: string;
+  placeholderFile?: string;
   fallbackTag?: string;
   strategyHighlights?: { title: string; text: string }[];
   metrics: { label: string; value: string }[];
@@ -191,62 +190,83 @@ export const winsSectionData = {
   eyebrow: "03 · Criativos Campeões & Estratégias Visuais",
   title: "Criativos Campeões & Estratégias",
   subtitle:
-    "Formatos reais de bancada, prova social em rádios e busca por intenção direta sustentaram os menores custos por conversa de 2026.",
+    "Prova social real, foto real do produto e busca por intenção sustentaram os menores custos por conversa de 2026: 699 conversas a R$ 2,98 nos 3 campeões do Q4.",
   creatives: [
     {
       id: "win-prova-social",
-      badge: "Criativo #01 · Meta Remarketing",
-      title: "Prova Social (vídeo de uso real)",
-      offerTested: "Transmissor funcionando em rádio de verdade; \"quem usa, confia\".",
-      visualStat: "45 conversas",
+      badge: "Criativo #01 · Meta · Conversas no WhatsApp",
+      title: "Prova Social — \"Faça como o Tiago\"",
+      offerTested: "Vídeo gravado pelo cliente: transmissor STR 30 WB operando na rádio dele. Quem usa, confia.",
+      visualStat: "375 conversas",
       visualPercent: 92,
-      imageSrc: provaSocialImg,
-      imageAlt: "Transmissor FM da Telenick em operação real em emissora de rádio",
-      fallbackTag: "Prova Social · Uso Real",
+      imageSrc: "/assets/aistudio/image_26cc8b87.png",
+      placeholderFile: "criativo-01.png",
+      fallbackTag: "Print Real do Anúncio",
       metrics: [
-        { label: "Período destaque", value: "01–08/10 (maior volume)" },
-        { label: "Custo remarketing", value: "< R$ 3 (mín. R$ 2,12)" },
-        { label: "Conversas", value: "45" }
+        { label: "Período destaque", value: "Q4 (01/10–09/12)" },
+        { label: "Custo por conversa", value: "R$ 3,38" },
+        { label: "Conversas", value: "375 (981 no ano a R$ 2,94)" }
       ]
     },
     {
       id: "win-nk6000",
       badge: "Criativo #02 · Meta",
-      title: "Foto do NK6000",
-      offerTested: "Processador de áudio profissional com foto real do equipamento.",
-      visualStat: "R$ 1,66 / conversa",
+      title: "Foto real do NK6000",
+      offerTested:
+        "Arte com a foto real do processador: \"Graves definidos e agudos cristalinos\" · 1 ano de garantia · Cotar agora.",
+      visualStat: "R$ 2,35 / conversa",
       visualPercent: 86,
-      imageSrc: nk6000Img,
-      imageAlt: "Processador de áudio profissional NK6000 da Telenick",
-      fallbackTag: "Produto Real · NK6000",
+      imageSrc: "/assets/aistudio/image_79de1405.png",
+      placeholderFile: "criativo-02.png",
+      fallbackTag: "Print Real do Anúncio",
       metrics: [
-        { label: "Período destaque", value: "01–08/10" },
-        { label: "Custo por conversa", value: "R$ 1,66" },
-        { label: "Conversas", value: "43" }
+        { label: "Período destaque", value: "Q4 (01/10–09/12)" },
+        { label: "Custo por conversa", value: "R$ 2,35" },
+        { label: "Conversas", value: "232 (1.017 no ano a R$ 2,38)" }
       ]
     },
     {
       id: "win-str100w",
       badge: "Criativo #03 · Meta",
-      title: "Vídeo rústico do STR 100W",
-      offerTested: "Demonstração direta de bancada, sem produção artificial.",
-      visualStat: "R$ 1,61 / conversa",
+      title: "Vídeo Prova Social do STR 100W",
+      offerTested:
+        "STR 100 WB ligado + \"Veja o que nossos clientes estão falando\": o transmissor escolhido por dezenas de rádios.",
+      visualStat: "R$ 2,94 / conversa",
       visualPercent: 82,
-      imageSrc: str100wImg,
-      imageAlt: "Teste de bancada do transmissor FM STR 100W da Telenick",
-      fallbackTag: "Bancada · STR 100W",
+      imageSrc: "/assets/aistudio/image_f90e64fc.png",
+      placeholderFile: "criativo-03.png",
+      fallbackTag: "Print Real do Anúncio",
       metrics: [
-        { label: "Período destaque", value: "01–08/10" },
-        { label: "Custo por conversa", value: "R$ 1,61" },
-        { label: "Conversas", value: "23" }
+        { label: "Período destaque", value: "Q4 (01/10–09/12)" },
+        { label: "Custo por conversa", value: "R$ 2,94" },
+        { label: "Conversas", value: "92 (320 no ano)" }
       ]
     }
   ] as CreativeWin[],
   googleHighlight: {
-    badge: "Destaque Google Ads · Pesquisa",
-    title: "NK001 — Tradução Simultânea & Auxílio Auditivo para Igrejas",
-    stat: "24 conversões a R$ 7,49",
-    detail: "Performance já na 1ª semana de veiculação · CTR médio de ~10% na rede de pesquisa."
+    badge: "Destaque Google Ads · Pesquisa 2026",
+    title: "Performance por Campanha no Google Search",
+    subtitle: "Campanhas orientadas à intenção de compra e busca por especificação técnica com alta conversão.",
+    campaigns: [
+      {
+        name: "P1 · Transmissores (Necessidade & Autoridade)",
+        metrics: [
+          { label: "Cliques / Impr.", value: "1.244 cliques · 12.893 impr." },
+          { label: "CTR Médio", value: "10,33%" },
+          { label: "Custo por Conversão", value: "R$ 39,41" },
+          { label: "Conversões", value: "75 leads gerados" }
+        ]
+      },
+      {
+        name: "NK001 · Tradução Simultânea & Igrejas",
+        metrics: [
+          { label: "Cliques / Impr.", value: "629 cliques · 7.216 impr." },
+          { label: "CTR Médio", value: "8,72%" },
+          { label: "Custo por Conversão", value: "R$ 16,52" },
+          { label: "Conversões", value: "260 conversões" }
+        ]
+      }
+    ]
   },
   businessContext: {
     eyebrow: "Validações Visuais & Próximos Passos",
@@ -271,48 +291,48 @@ export const winsSectionData = {
   }
 };
 
-export interface LearningFailureItem {
+export interface LearningCardItem {
+  variant: 'worked' | 'avoid';
   tag: string;
   title: string;
-  worked: string;
-  avoid: string;
+  text: string;
   newRule: string;
 }
 
 export const learningsSectionData = {
   eyebrow: "04 · Aprendizados",
   title: "O Que Funcionou × O Que Evitar · Regras 2027",
-  subtitle: "Diretrizes práticas consolidadas a partir dos testes e auditorias de out–dez/2026.",
+  subtitle: "Diretrizes tiradas dos dados de mídia e do Kommo entre out e dez/2026.",
   items: [
     {
-      tag: "Geografia / Segmentação",
-      title: "Intenção exata & LP dedicada × Tráfego aberto",
-      worked: "Google Search por intenção (\"transmissor FM\", troca por queima) e Norte/Nordeste para paredões de som.",
-      avoid: "NK6000 aberto (90% de leads desqualificados antes de negativar \"amplificador\") e anúncio levando para a home.",
-      newRule: "Palavras exatas + lista de negativas revisada toda semana; cada produto com campanha e LP próprias."
+      variant: "worked",
+      tag: "FUNCIONOU · CRIATIVOS / PRODUÇÃO",
+      title: "Material real > produção artificial",
+      text: "Os 3 anúncios mais eficientes do Q4 são material real (vídeo de cliente, foto real do NK6000, vídeo do STR 100W): 699 conversas a R$ 2,98, menos da metade do CPL geral do Q4 (R$ 6,90).",
+      newRule: "Captação mensal com data fixa, banco de vídeos por modelo e 1 vídeo de cliente por mês."
     },
     {
-      tag: "Criativos / Produção",
-      title: "Captação mensal fixa × Gravação sem agenda",
-      worked: "Vídeos rústicos de bancada, prova social em rádios e foto real do equipamento.",
-      avoid: "Depender da agenda do Nícolas para gravar (áudio comparativo do NK6000 pendente desde outubro).",
-      newRule: "Calendário de captação mensal com data fixa; banco completo de vídeos por modelo."
+      variant: "worked",
+      tag: "FUNCIONOU · OFERTA / COMERCIAL",
+      title: "Reativação da base + cadência no Kommo",
+      text: "Depois do disparo de Black Friday (27/11), 7 vendas da base somaram R$ 50,2 mil até 08/12, ou 39% do faturamento do Q4.",
+      newRule: "Régua de reativação trimestral (jan, abr, jun) com oferta e prazo + CRM semanal com o Ian às terças."
     },
     {
-      tag: "Atribuição / Dados",
-      title: "Rastreio no Kommo × Perda de origem no WhatsApp",
-      worked: "Tags automáticas de origem e produto no Kommo + dashboard mensal de leitura.",
-      avoid: "Origem perdida quando o cliente edita a mensagem do WhatsApp (vendas marcadas como \"orgânico\" no Omie/CRM).",
-      newRule: "SDR confirma a origem no 1º contato e registra 100% das vendas no Kommo com tag de origem."
+      variant: "avoid",
+      tag: "EVITAR · ATRIBUIÇÃO / DADOS",
+      title: "Venda sem origem = ROAS invisível",
+      text: "72% dos leads do Q4 (616 de 859) estão sem tag de origem. 6 das 19 vendas (R$ 41,9 mil) não têm origem: o ROAS confirmado fica em 4,5x quando pode estar perto de 10,7x.",
+      newRule: "Nenhuma venda fecha no Kommo sem tag de origem. O SDR confirma a origem no 1º contato e cada anúncio/LP leva um código na mensagem."
     },
     {
-      tag: "Oferta / Comercial",
-      title: "Cadência SDR & reativação × Pipeline parado",
-      worked: "Cadência D+1/D+3/D+7, reativação de leads de 45 dias na Black Friday (5+ \"Quero!\") e alerta anti-serviço na LP do NK001.",
-      avoid: "Propostas paradas sem follow-up (~R$ 500 mil acumulados no pipeline) e uso da LP antiga de transmissores.",
-      newRule: "CRM semanal com o Ian (terças); nenhuma proposta fica 7 dias sem contato."
+      variant: "avoid",
+      tag: "EVITAR · FUNIL / VELOCIDADE",
+      title: "Lead parado e proposta sem follow-up",
+      text: "47% dos leads do Q4 (404) ainda estão em Atendimento; 84 dos 185 perdidos foram por \"sem resposta\" e 312 oportunidades estão paradas em Follow-up D+1.",
+      newRule: "Nenhum lead passa 48h em Atendimento, nenhuma proposta passa 7 dias sem contato e todo lead perdido tem motivo registrado."
     }
-  ] as LearningFailureItem[]
+  ] as LearningCardItem[]
 };
 
 export interface TimelinePhaseItem {
@@ -344,12 +364,14 @@ export const projectTimeline2026Data = {
     {
       label: "Landing Pages",
       value: "4 LPs",
-      detail: "Transmissores, NK001 e NK6000 (23–24/11, no ar até 01/12) + LP Paredão de Som (prévia 04/12)."
+      detail:
+        "Transmissores, NK001 e NK6000 no ar (23–24/11), com WhatsApp medido como conversão no Google + LP Paredão de Som (prévia 04/12)."
     },
     {
       label: "CRM & Automações",
-      value: "5+ estruturas",
-      detail: "Tags origem/produto, follow-up D+1/D+3/D+7, tagueamento por palavra-chave, IA SDR e reativação."
+      value: "11 etapas + 5 automações",
+      detail:
+        "Cadência D+1/D+3/D+7/D+30 e etapa Quente, tags de produto e origem, IA SDR, motivos de perda e reativação. 859 leads tratados no Q4."
     }
   ] as TimelinePhaseItem[],
   meetings: [
@@ -374,7 +396,7 @@ export const projectTimeline2026Data = {
     { date: "18/11", item: "Número \"TELENICK IA SDR\"" },
     { date: "23–24/11", item: "3 LPs novas (Transmissores, NK001, NK6000), no Google Ads até 01/12" },
     { date: "24/11", item: "2 planilhas de auditoria de leads e oportunidades" },
-    { date: "27/11", item: "Disparo de reativação de Black Friday (leads de 45 dias)" },
+    { date: "27/11", item: "Disparo de reativação de Black Friday (leads de 45 dias) → 7 vendas da base, R$ 50,2 mil até 08/12" },
     { date: "04/12", item: "LP Paredão de Som (prévia final para aprovação)" }
   ] as TechDeliveryItem[],
   pendingNote: "Falta levantar (eKyte): total de estáticos e vídeos de anúncio publicados e total de relatórios semanais."
@@ -401,12 +423,16 @@ export const goals2027Data = {
   eyebrow: "06 · Visão, Metas de Crescimento & Escala de Mídia",
   title: "Visão 2027, Metas & Novas Alavancas",
   expansion: {
-    digitalCurrentLabel: "R$ 40 mil/mês",
     digitalTargetNumeric: 50,
-    digitalTargetLabel: "R$ 50 mil/mês até jun/2027",
-    conversionLabel: "Conversão lead → venda: 2% → 4%",
-    costPerSaleLabel: "Custo por venda alvo: R$ 500–600 (8 a 10 transmissores/mês)",
-    shortcutLabel: "Atalho imediato: fechar 10% do pipeline aberto de R$ 500 mil = R$ 50 mil",
+    digitalTargetCaption: "em vendas de origem digital rastreada",
+    currentBenchmarkNote:
+      "Hoje: ~R$ 13 mil/mês com origem de mídia confirmada · faturamento total do CRM em out–nov: R$ 48,9 mil/mês.",
+    bullets: [
+      "Rastreio de origem: 28% → 90% dos leads com tag",
+      "Conversão lead → venda: ~2,2% → 3%",
+      "Custo de mídia por venda rastreada: ≤ R$ 500 (7 a 8 vendas digitais/mês)"
+    ],
+    shortcutLabel: "Atalho imediato: fechar 10 vendas das 93 oportunidades em Proposta/Quente (R$ 172 mil)",
     productSplit: [
       { label: "Transmissores para rádios", value: "R$ 30 mil/mês", sharePercent: 60 },
       { label: "Paredões de som", value: "R$ 10 mil/mês", sharePercent: 20 },
@@ -419,32 +445,32 @@ export const goals2027Data = {
     subtitle:
       "Critério de qualificação: lead com produto definido (tag no Kommo), interesse em compra (não serviço/conserto) e orçamento em até 24h.",
     scaleRule:
-      "Critério de escala: +R$ 500/mês de verba quando o custo por venda permanecer < R$ 600 por 2 meses seguidos.",
+      "Regra de escala: a verba só sobe no Q2 se o custo por venda rastreada do Q1 ficar ≤ R$ 600.",
     stages: [
       {
         stage: "Histórico · Q4/2026",
         period: "out–dez/26",
-        budget: "R$ 2.600–3.130/mês",
-        leadsRange: "~430 contatos/mês (nov)",
-        cplTarget: "CPL R$ 7,23",
+        budget: "R$ 2.950–3.165/mês",
+        leadsRange: "435–480 contatos/mês",
+        cplTarget: "CPL R$ 6,12 (out) · R$ 7,27 (nov)",
         qualification: "Estruturar funil, LPs e CRM",
         barPercent: 62
       },
       {
         stage: "Q1 2027 · Consolidação",
         period: "jan–mar/27",
-        budget: "R$ 2.600–3.100/mês",
-        leadsRange: "400–450 contatos/mês",
+        budget: "R$ 3.200–3.450/mês",
+        leadsRange: "430–480 contatos/mês",
         cplTarget: "CPL ≤ R$ 7,50",
-        qualification: "LPs novas no ar, fechamento de pipeline e conversão",
+        qualification: "Anúncios campeões de volta ao ar, LPs no domínio, pipeline e rastreio de origem",
         barPercent: 78
       },
       {
         stage: "Q2 2027 · Escala Qualificada",
         period: "abr–jun/27",
-        budget: "R$ 3.100–3.600/mês",
-        leadsRange: "450–550 contatos/mês",
-        cplTarget: "CPL ≤ R$ 8 (maior qualificação)",
+        budget: "R$ 3.500–4.000/mês",
+        leadsRange: "500–550 contatos/mês",
+        cplTarget: "CPL ≤ R$ 8",
         qualification: "Produtos de margem alta e temporada junina",
         barPercent: 95
       }
@@ -459,19 +485,22 @@ export const goals2027Data = {
         id: "radios-confiam",
         title: "\"Rádios que confiam na Telenick\"",
         impact: "Prova Social Nacional",
-        detail: "Mapa de clientes pelo Brasil e depoimentos em vídeo de emissoras operando com transmissores Telenick."
+        detail:
+          "Mapa de clientes pelo Brasil e depoimentos em vídeo de emissoras operando com transmissores Telenick. O vídeo de cliente foi o anúncio com mais conversas do ano (981)."
       },
       {
         id: "revisao-fabrica",
         title: "Revisão preventiva de fábrica",
         impact: "Receita Recorrente & Upgrade",
-        detail: "Serviço de revisão para o parque instalado como receita recorrente e porta de entrada para troca de equipamento."
+        detail:
+          "Serviço de revisão para o parque instalado como receita recorrente e porta de entrada para troca de equipamento. 168 leads hoje em Suporte no Kommo são a base para ofertar."
       },
       {
         id: "combo-antena",
         title: "Combo transmissor + kit antena/cabo",
         impact: "+R$ 1.000–2.500 por venda",
-        detail: "Aumento direto do ticket médio oferecendo a solução completa de irradiação já configurada."
+        detail:
+          "Aumento direto do ticket médio (hoje R$ 6,9 mil) oferecendo a solução completa de irradiação já configurada."
       },
       {
         id: "frete-gratis",
@@ -488,13 +517,49 @@ export const goals2027Data = {
       {
         id: "reativacao-trimestral",
         title: "Régua de reativação trimestral",
-        impact: "Destravar ~R$ 500 mil parados",
-        detail: "Campanhas periódicas no Kommo e remarketing para recuperar propostas que não fecharam na primeira janela."
+        impact: "DESTRAVAR R$ 2,79 MI EM ABERTO",
+        detail:
+          "Campanhas no Kommo + remarketing para as 535 oportunidades abertas. A reativação da Black Friday já gerou R$ 50 mil em 3 semanas."
       }
     ] as NewIdeaItem[],
     pendingValidation:
       "Falta levantar/confirmar com Nícolas: meta de faturamento total da empresa, margem por produto, viabilidade do frete grátis e capacidade operacional de revisão técnica."
   }
+};
+
+export interface AlwaysOnRowItem {
+  front: string;
+  channel: string;
+  budget: string;
+  isTotal?: boolean;
+}
+
+export const alwaysOnBasePlan = {
+  eyebrow: "Base Always-On · Semestre Inteiro",
+  title: "BASE ALWAYS-ON (roda o semestre inteiro)",
+  rows: [
+    {
+      front: "Transmissores (intenção)",
+      channel: "Google Search + LP Transmissores",
+      budget: "R$ 1.000/mês"
+    },
+    {
+      front: "NK001 Igrejas",
+      channel: "Google Search + LP NK001",
+      budget: "R$ 450/mês (R$ 15/dia)"
+    },
+    {
+      front: "Conversas WhatsApp",
+      channel: "Meta (conversa + remarketing LP 90D)",
+      budget: "R$ 850/mês"
+    },
+    {
+      front: "Total always-on",
+      channel: "Base fixa mensal do semestre",
+      budget: "~R$ 2.300/mês (as frentes sazonais somam R$ 600–1.000/mês por cima)",
+      isTotal: true
+    }
+  ] as AlwaysOnRowItem[]
 };
 
 export interface CampaignDetailField {
@@ -517,6 +582,7 @@ export interface MonthQuadrantPlan {
   month: string;
   quarterLabel: string;
   focusTitle?: string;
+  monthTotal?: string;
   campaigns: CampaignCardItem[];
 }
 
@@ -535,7 +601,7 @@ export const q1CampaignsSchedule: MonthQuadrantPlan[] = [
           { label: "Canal", value: "Kommo + remarketing Meta." },
           { label: "Criativo / ângulo", value: "Mensagem em vídeo do Nícolas." },
           { label: "Verba", value: "R$ 300" },
-          { label: "Meta esperada", value: "10% do pipeline", highlight: true }
+          { label: "Meta esperada", value: "10 vendas das 93 oportunidades em Proposta/Quente", highlight: true }
         ]
       },
       {
@@ -543,8 +609,8 @@ export const q1CampaignsSchedule: MonthQuadrantPlan[] = [
         period: "jan–fev (até Carnaval 06–10/02)",
         budgetNumeric: 600,
         fields: [
-          { label: "Oferta / produto", value: "Transmissor 25/30W para paredões." },
-          { label: "Canal", value: "Meta + Google + LP Paredão (Norte/Nordeste)." },
+          { label: "Oferta / produto", value: "Transmissor STR 25/30 WB para paredões" },
+          { label: "Canal", value: "Meta + Google (publicar a campanha que está em rascunho) + LP Paredão (Norte/Nordeste)" },
           { label: "Criativo / ângulo", value: "Carros tocando juntos." },
           { label: "Verba", value: "R$ 600/mês" },
           { label: "Meta esperada", value: "4 vendas/mês", highlight: true }
@@ -579,6 +645,17 @@ export const q1CampaignsSchedule: MonthQuadrantPlan[] = [
           { label: "Criativo / ângulo", value: "Checklist de conformidade." },
           { label: "Verba", value: "R$ 300/mês" }
         ]
+      },
+      {
+        title: "NK001 Igrejas · reforço",
+        period: "a partir de 01/02",
+        budgetNumeric: 150,
+        fields: [
+          { label: "Oferta / produto", value: "Tradução simultânea e auxílio auditivo" },
+          { label: "Canal", value: "Google Search (aumentar o orçamento da campanha que já roda)" },
+          { label: "Criativo / ângulo", value: "Ninguém da igreja fica de fora da mensagem" },
+          { label: "Verba", value: "+R$ 150 (de R$ 450 para R$ 600)" }
+        ]
       }
     ]
   },
@@ -589,12 +666,23 @@ export const q1CampaignsSchedule: MonthQuadrantPlan[] = [
     focusTitle: "Margem alta",
     campaigns: [
       {
+        title: "Ouça a Diferença (NK6000)",
+        period: "março",
+        budgetNumeric: 400,
+        fields: [
+          { label: "Oferta / produto", value: "NK6000" },
+          { label: "Canal", value: "Meta (vídeo) + remarketing" },
+          { label: "Criativo / ângulo", value: "Áudio comparativo antes/depois na saída do processador" },
+          { label: "Verba", value: "R$ 400" }
+        ]
+      },
+      {
         title: "Revisão de Fábrica",
         period: "mar–abr",
         budgetNumeric: 300,
         fields: [
           { label: "Oferta / produto", value: "Revisão preventiva do parque instalado." },
-          { label: "Canal", value: "Google + base do CRM." },
+          { label: "Canal", value: "Google + base do CRM (168 leads em Suporte)" },
           { label: "Criativo / ângulo", value: "Técnico na bancada." },
           { label: "Verba", value: "R$ 300/mês" },
           { label: "Meta esperada", value: "10 revisões", highlight: true }
@@ -617,7 +705,7 @@ export const q1CampaignsSchedule: MonthQuadrantPlan[] = [
           { label: "Canal", value: "WhatsApp/Kommo + remarketing." },
           { label: "Criativo / ângulo", value: "Depoimento de rádio." },
           { label: "Verba", value: "R$ 300" },
-          { label: "Meta esperada", value: "5 vendas", highlight: true }
+          { label: "Meta esperada", value: "5 vendas (referência: a reativação da BF fez 7)", highlight: true }
         ]
       },
       {
@@ -625,10 +713,16 @@ export const q1CampaignsSchedule: MonthQuadrantPlan[] = [
         period: "a partir de abr (Q2)",
         budgetNumeric: 3500,
         fields: [
-          { label: "Objetivo / escala", value: "Avançar de R$ 2.600/mês para R$ 3.500/mês com base nos indicadores validados no Q1." },
-          { label: "Canal", value: "Meta Ads + Google Ads (frentes de menor custo por venda)." },
+          {
+            label: "Objetivo / escala",
+            value: "Subir de ~R$ 3.300/mês para R$ 3.500–4.000/mês se o custo por venda rastreada do Q1 ficar ≤ R$ 600"
+          },
+          {
+            label: "Canal",
+            value: "Meta + Google nas frentes de menor custo por venda (prioridade: NK001 e Prova Social)"
+          },
           { label: "Projeção", value: "Calibrada por CPL, taxa de qualificação e conversão apurados no período anterior." },
-          { label: "Verba", value: "R$ 2.600 → R$ 3.500/mês" },
+          { label: "Verba", value: "R$ 3.300 → R$ 3.500–4.000/mês" },
           { label: "Meta esperada", value: "Escala previsível mantendo CAC", highlight: true }
         ]
       }
@@ -698,9 +792,9 @@ export const premisesAndRisksData = {
   clientSide: {
     title: "Compromissos da Telenick",
     points: [
-      "Registrar 100% das vendas no Kommo com origem confirmada no 1º contato.",
+      "Registrar 100% das vendas no Kommo com tag de origem confirmada no 1º contato.",
       "SDR (Ian) com cadência D+1/D+3/D+7 e propostas enviadas em até 24h.",
-      "Gravar conteúdo mensal (bancada, áudio do NK6000 e depoimentos de rádios).",
+      "Gravar conteúdo mensal: bancada, áudio do NK6000 e 1 vídeo de cliente/rádio por mês.",
       "Aprovar LPs e ofertas em até 48h.",
       "Manter estoque dos modelos mais vendidos (STR 25/30 WB, kits) e definir condições comerciais (frete, combo).",
       "Manter orçamento de mídia estável e pagamento em dia."
@@ -714,15 +808,17 @@ export const premisesAndRisksData = {
       "Produção com material real, sem IA; vídeos de bancada e prova social.",
       "LPs no domínio oficial e otimização contínua (CRO).",
       "Dashboard mensal e relatório semanal de tráfego.",
+      "Checagem semanal de anúncios com erro, reprovados ou parados nas duas contas.",
       "Automações no Kommo, régua de reativação e IA de atendimento no recesso."
     ]
   },
   risksTitle: "Riscos Principais & Pontos de Atenção",
   risks: [
-    "Perda de origem das vendas (cliente editando mensagem do WhatsApp / registro sem tag).",
+    "Perda de origem das vendas: 72% dos leads do Q4 sem tag (cliente editando a mensagem do WhatsApp / registro sem tag).",
     "Atraso na gravação de conteúdo técnico (bancada e comparativo sonoro do NK6000).",
-    "Pipeline parado sem follow-up sistemático (~R$ 500 mil em propostas abertas).",
+    "Pipeline parado sem follow-up: 535 oportunidades (R$ 2,79 mi) e 47% dos leads do Q4 ainda em Atendimento.",
     "Dependência de uma única pessoa na operação comercial (Ian).",
+    "Anúncios campeões fora do ar por erro de veiculação.",
     "Sazonalidade comercial de dezembro e início de janeiro."
   ]
 };
@@ -740,13 +836,18 @@ export const deliveriesTableData = {
   subtitle: "Responsabilidades e marcos conectados ao plano tático e à governança semanal.",
   rows: [
     {
+      when: "Janeiro · até 09/01",
+      what: "Religar campeões e limpar contas: corrigir os erros dos anúncios Prova Social e STR 100W, ativar os anúncios novos parados e corrigir os 3 anúncios reprovados e o conflito de negativas no Google.",
+      who: "Manu + Andreas"
+    },
+    {
       when: "Janeiro · até 15/01",
-      what: "LPs novas e LP Paredão no domínio oficial; campanhas Pipeline 2027 e Paredão Sincronizado no ar.",
+      what: "LPs novas e LP Paredão no domínio oficial; publicar a campanha Paredões (hoje em rascunho); Pipeline 2027 e Paredão Sincronizado no ar.",
       who: "V4 (Giovanna, Manu) + Nícolas (aprovação)"
     },
     {
       when: "Janeiro · toda terça",
-      what: "CRM semanal com o Ian para destravar propostas e garantir cadência D+1/D+3/D+7.",
+      what: "CRM semanal com o Ian para destravar propostas e garantir cadência D+1/D+3/D+7. Meta: zerar os leads com mais de 48h em Atendimento.",
       who: "Andreas + Ian"
     },
     {
@@ -756,7 +857,7 @@ export const deliveriesTableData = {
     },
     {
       when: "Fevereiro · 01/02",
-      what: "Lançamento das frentes Dia Mundial do Rádio, NK2000 Anatel e NK001 para igrejas.",
+      what: "Lançamento das frentes Dia Mundial do Rádio, NK2000 Anatel e reforço de verba no NK001 Igrejas.",
       who: "V4 + Nícolas (condições)"
     },
     {
@@ -771,7 +872,7 @@ export const deliveriesTableData = {
     },
     {
       when: "Abril · 01–30/04",
-      what: "Campanha Reativação Q2 e revisão de verba conforme critério de escala (custo/venda < R$ 600).",
+      what: "Campanha Reativação Q2 e revisão de verba conforme critério de escala (custo por venda rastreada ≤ R$ 600).",
       who: "Andreas + Manu + Ian"
     },
     {
@@ -786,7 +887,7 @@ export const deliveriesTableData = {
     },
     {
       when: "Contínuo · semanal/mensal",
-      what: "Relatório semanal de tráfego · revisão de negativas · auditoria de pipeline · dashboard mensal.",
+      what: "Relatório semanal de tráfego · revisão de negativas · checagem de anúncios com erro/reprovados · auditoria de pipeline · % de leads com origem · dashboard mensal.",
       who: "Manu, Andreas, Ian"
     }
   ] as DeliveryRowItem[]

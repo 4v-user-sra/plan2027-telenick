@@ -1,6 +1,6 @@
 import { useEffect, useRef, useState } from 'react';
 import { motion, useScroll, useSpring, useTransform } from 'motion/react';
-import { q1CampaignsSchedule } from '../data';
+import { alwaysOnBasePlan, q1CampaignsSchedule } from '../data';
 import { FadeIn } from './FadeIn';
 
 export function QuarterlySchedule() {
@@ -45,9 +45,51 @@ export function QuarterlySchedule() {
           <h2 className="text-3xl sm:text-4xl md:text-5xl font-heading font-bold text-brand-ivory mb-4 text-balance">
             Plano de Campanhas Mês a Mês (Jan–Jun/2027)
           </h2>
-          <p className="text-base md:text-lg text-brand-ivory/75 max-w-3xl leading-relaxed mb-16 md:mb-20">
+          <p className="text-base md:text-lg text-brand-ivory/75 max-w-3xl leading-relaxed mb-12">
             Calendário comercial por linha de produto (Transmissores, Paredões, NK6000, NK2000, NK001 e Revisão de Fábrica) · propostas da V4 para validar com o Nícolas.
           </p>
+        </FadeIn>
+
+        {/* Base Always-On (roda o semestre inteiro) */}
+        <FadeIn delay={0.04} className="mb-12 md:mb-14">
+          <div className="bg-brand-surface/92 border border-brand-gold/30 rounded-[16px] overflow-hidden">
+            <div className="px-6 py-4 border-b border-brand-gold/20 flex items-center justify-between flex-wrap gap-2">
+              <h3 className="text-base sm:text-lg font-heading font-bold text-brand-gold-light">
+                {alwaysOnBasePlan.title}
+              </h3>
+              <span className="text-xs text-brand-gold font-semibold uppercase tracking-wider">
+                {alwaysOnBasePlan.eyebrow}
+              </span>
+            </div>
+            <div className="overflow-x-auto">
+              <table className="w-full text-left border-collapse">
+                <tbody className="divide-y divide-brand-gold/10 text-xs sm:text-sm tabular-nums">
+                  {alwaysOnBasePlan.rows.map((row) => (
+                    <tr
+                      key={row.front}
+                      className={
+                        row.isTotal
+                          ? 'bg-brand-black/60 font-semibold text-brand-gold-light'
+                          : 'hover:bg-brand-gold/[0.03] transition-colors'
+                      }
+                    >
+                      <td className="py-3.5 px-6 font-semibold text-brand-ivory whitespace-nowrap">
+                        {row.front}
+                      </td>
+                      <td className="py-3.5 px-6 text-brand-ivory/80">{row.channel}</td>
+                      <td
+                        className={`py-3.5 px-6 sm:text-right ${
+                          row.isTotal ? 'text-brand-gold-light font-bold' : 'text-brand-gold font-semibold'
+                        }`}
+                      >
+                        {row.budget}
+                      </td>
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            </div>
+          </div>
         </FadeIn>
 
         {/* Left-aligned Scroll-Animated Track + Month Quadrants */}
