@@ -636,17 +636,6 @@ export const q1CampaignsSchedule: MonthQuadrantPlan[] = [
         ]
       },
       {
-        title: "Sua rádio em dia com a Anatel",
-        period: "fev–mar",
-        budgetNumeric: 300,
-        fields: [
-          { label: "Oferta / produto", value: "NK2000 (conformidade técnica)." },
-          { label: "Canal", value: "Google." },
-          { label: "Criativo / ângulo", value: "Checklist de conformidade." },
-          { label: "Verba", value: "R$ 300/mês" }
-        ]
-      },
-      {
         title: "NK001 Igrejas · reforço",
         period: "a partir de 01/02",
         budgetNumeric: 150,
@@ -796,7 +785,6 @@ export const premisesAndRisksData = {
       "SDR (Ian) com cadência D+1/D+3/D+7 e propostas enviadas em até 24h.",
       "Gravar conteúdo mensal: bancada, áudio do NK6000 e 1 vídeo de cliente/rádio por mês.",
       "Aprovar LPs e ofertas em até 48h.",
-      "Manter estoque dos modelos mais vendidos (STR 25/30 WB, kits) e definir condições comerciais (frete, combo).",
       "Manter orçamento de mídia estável e pagamento em dia."
     ]
   },
@@ -806,7 +794,6 @@ export const premisesAndRisksData = {
       "Palavras exatas e negativas revisadas toda semana; controle rigoroso de CPL e custo por venda.",
       "CRM semanal com o Ian (terças) e auditoria mensal do pipeline.",
       "Produção com material real, sem IA; vídeos de bancada e prova social.",
-      "LPs no domínio oficial e otimização contínua (CRO).",
       "Dashboard mensal e relatório semanal de tráfego.",
       "Checagem semanal de anúncios com erro, reprovados ou parados nas duas contas.",
       "Automações no Kommo, régua de reativação e IA de atendimento no recesso."

@@ -131,9 +131,6 @@ export function QuarterlySchedule() {
                     <div className="bg-brand-surface/92 border border-brand-gold/30 rounded-[16px] p-6 sm:p-8">
                       <div className="pb-5 mb-6 border-b border-brand-gold/20 flex flex-wrap items-baseline justify-between gap-2">
                         <div>
-                          <span className="text-xs font-mono font-bold uppercase tracking-[0.2em] text-brand-gold block mb-1.5 tabular-nums">
-                            {monthBlock.index} · {monthBlock.quarterLabel}
-                          </span>
                           <h3 className="text-3xl sm:text-4xl font-heading font-bold text-brand-gold-light">
                             {monthBlock.month}
                           </h3>
